@@ -1,0 +1,1722 @@
+[
+    {
+        "name": "Specific category",
+        "description": "Finance,Economics,Commerce,Societal,Health,Academy,Sports,Food,Agriculture,Travel,Geospatial,Political,Consumer,Transport,Logistics,Environmental,Real-Estate,Legal,Entertainment,Energy,Hospitality"
+    },
+    {
+        "name": "Scope",
+        "description": "Supranational Union,National,Subnational,Municipality,Urban,Rural"
+    },
+    {
+        "name": "Language",
+        "description": "Mandarin Chinese,Spanish,English,Arabic,Hindi,Bengali"
+    },
+    {
+        "name": "Type",
+        "description": "Tabular,Graph,Text,Image,Sound,Video"
+    },
+    {
+        "name": "Usage",
+        "description": "Training, validating, and testing"
+    },
+    {
+        "name": "File-Formats",
+        "description": "CSV,JSON,XML,KML,GeoJSON,Shapefile,GML"
+    },
+    {
+        "name": "Licenses",
+        "description": "Creative-Commons,GPL, OtherNon-Open datalicenses"
+    },
+    {
+        "name": "Last-Updated",
+        "description": "Last-Hour, Last-Day, Last-Week, Last-Month, Last-Year"
+    },
+    {
+        "name": "File-Size",
+        "description": "Minimum, Maximum, Range"
+    },
+    {
+        "name": "Status",
+        "description": "Verified, In-Preparation, Deactivated(or Deprecated)"
+    },
+    {
+        "name": "Number ofrecords",
+        "description": "100s, 1000s, 10000s, 100000s, Millions"
+    },
+    {
+        "name": "Number ofvariables",
+        "description": "Less than 10, 10s, 100s, 1000s, 10000s"
+    },
+    {
+        "name": "Services",
+        "description": "Individual,Aggregation"
+    },
+    {
+        "name": "Comprehensive Knowledge Archive Network (CKAN)",
+        "description": "AGPL"
+    },
+    {
+        "name": "DKAN",
+        "description": "GPL"
+    },
+    {
+        "name": "Dataverse",
+        "description": "Apache"
+    },
+    {
+        "name": "DSpace",
+        "description": "BSD"
+    },
+    {
+        "name": "OpenML",
+        "description": "BSD"
+    },
+    {
+        "name": "Amazon Datasets",
+        "description": "https://registry.opendata.aws/"
+    },
+    {
+        "name": "Awesome Public Datasets Collection",
+        "description": "https://github.com/awesomedata/awesome-public-datasets"
+    },
+    {
+        "name": "data.world",
+        "description": "https://data.world/datasets/machine-learning"
+    },
+    {
+        "name": "Datahub – Core Datasets",
+        "description": "https://datahub.io/docs/core-data"
+    },
+    {
+        "name": "DataONE",
+        "description": "https://www.dataone.org/"
+    },
+    {
+        "name": "DataPortals",
+        "description": "https://dataportals.org/"
+    },
+    {
+        "name": "Datasetlist.com",
+        "description": "https://www.datasetlist.com"
+    },
+    {
+        "name": "Global Open Data Index –Open Knowledge Foundation",
+        "description": "https://okfn.org/Archived25 May 2020 at theWayback Machine"
+    },
+    {
+        "name": "Google Dataset Search",
+        "description": "https://datasetsearch.research.google.com/"
+    },
+    {
+        "name": "Hugging Face",
+        "description": "https://huggingface.co/docs/datasets/"
+    },
+    {
+        "name": "IBM's Data Asset Exchange",
+        "description": "https://developer.ibm.com/exchanges/data/"
+    },
+    {
+        "name": "Jupyter– Tutorial Data",
+        "description": "https://jupyter-tutorial.readthedocs.io/en/latest/data-processing/opendata.html"
+    },
+    {
+        "name": "Kaggle",
+        "description": "https://www.kaggle.com/datasets"
+    },
+    {
+        "name": "Machine learning datasets",
+        "description": "https://macgence.com/data-sets-and-cataloges/"
+    },
+    {
+        "name": "Major Smart Cities with Open Data",
+        "description": "https://rlist.io/l/major-smart-cities-with-open-data-portals"
+    },
+    {
+        "name": "Microsoft Datasets",
+        "description": "https://msropendata.com/datasets"
+    },
+    {
+        "name": "Open Data Inception",
+        "description": "https://opendatainception.io/"
+    },
+    {
+        "name": "Opendatasoft",
+        "description": "https://data.opendatasoft.com/explore/dataset/open-data-sources%40public/table/?sort=code_en"
+    },
+    {
+        "name": "OpenDOAR",
+        "description": "https://v2.sherpa.ac.uk/opendoar/"
+    },
+    {
+        "name": "OpenML",
+        "description": "https://www.openml.org/search?type=data"
+    },
+    {
+        "name": "Papers with Code",
+        "description": "https://paperswithcode.com/datasets"
+    },
+    {
+        "name": "Penn Machine Learning Benchmarks",
+        "description": "https://github.com/EpistasisLab/pmlb/tree/master/datasets"
+    },
+    {
+        "name": "Public APIs",
+        "description": "https://github.com/public-apis/public-apis"
+    },
+    {
+        "name": "Registry of Open Access Repositories",
+        "description": "http://roar.eprints.org/"
+    },
+    {
+        "name": "REgistry of REsearch Data REpositories",
+        "description": "https://www.re3data.org/"
+    },
+    {
+        "name": "UCI Machine Learning Repository",
+        "description": "https://archive.ics.uci.edu/"
+    },
+    {
+        "name": "Speech Dataset",
+        "description": "https://www.shaip.com/offerings/speech-data-catalog/"
+    },
+    {
+        "name": "Visual Data Discovery",
+        "description": "https://visualdata.io/discovery"
+    },
+    {
+        "name": "Netflix Prize",
+        "description": "Movie ratings on Netflix."
+    },
+    {
+        "name": "Amazon reviews",
+        "description": "US product reviews fromAmazon.com."
+    },
+    {
+        "name": "OpinRank Review Dataset",
+        "description": "Reviews of cars and hotels fromEdmunds.comandTripAdvisorrespectively."
+    },
+    {
+        "name": "MovieLens",
+        "description": "22,000,000 ratings and 580,000 tags applied to 33,000 movies by 240,000 users."
+    },
+    {
+        "name": "Yahoo! Music User Ratings of Musical Artists",
+        "description": "Over 10M ratings of artists by Yahoo users."
+    },
+    {
+        "name": "Car Evaluation Data Set",
+        "description": "Car properties and their overall acceptability."
+    },
+    {
+        "name": "YouTube Comedy Slam Preference Dataset",
+        "description": "User vote data for pairs of videos shown on YouTube. Users voted on funnier videos."
+    },
+    {
+        "name": "Skytrax User Reviews Dataset",
+        "description": "User reviews of airlines, airports, seats, and lounges from Skytrax."
+    },
+    {
+        "name": "Teaching Assistant Evaluation Dataset",
+        "description": "Teaching assistant reviews."
+    },
+    {
+        "name": "Vietnamese Students' Feedback Corpus (UIT-VSFC)",
+        "description": "Students' Feedback."
+    },
+    {
+        "name": "Vietnamese Social Media Emotion Corpus (UIT-VSMEC)",
+        "description": "Users' Facebook Comments."
+    },
+    {
+        "name": "Vietnamese Open-domain Complaint Detection dataset (ViOCD)",
+        "description": "Customer product reviews"
+    },
+    {
+        "name": "ViHOS: Hate Speech Spans Detection for Vietnamese",
+        "description": "Social Media Texts"
+    },
+    {
+        "name": "NYSK Dataset",
+        "description": "English news articles about the case relating to allegations of sexual assault against the formerIMFdirectorDominique Strauss-Kahn."
+    },
+    {
+        "name": "The Reuters Corpus Volume 1",
+        "description": "Large corpus ofReutersnews stories in English."
+    },
+    {
+        "name": "The Reuters Corpus Volume 2",
+        "description": "Large corpus ofReutersnews stories in multiple languages."
+    },
+    {
+        "name": "Thomson Reuters Text Research Collection",
+        "description": "Large corpus of news stories."
+    },
+    {
+        "name": "Saudi Newspapers Corpus",
+        "description": "31,030 Arabic newspaper articles."
+    },
+    {
+        "name": "RE3D (Relationship and Entity Extraction Evaluation Dataset)",
+        "description": "Entity and Relation marked data from various news and government sources. Sponsored by Dstl"
+    },
+    {
+        "name": "ExaminerSpam Clickbait Catalogue",
+        "description": "Clickbait, spam, crowd-sourced headlines from 2010 to 2015"
+    },
+    {
+        "name": "ABCAustralia News Corpus",
+        "description": "Entire news corpus of ABC Australia from 2003 to 2019"
+    },
+    {
+        "name": "Worldwide News – Aggregate of 20KFeeds",
+        "description": "One week snapshot of all online headlines in 20+ languages"
+    },
+    {
+        "name": "ReutersNews Wire Headline",
+        "description": "11 Years of timestamped events published on the news-wire"
+    },
+    {
+        "name": "The Irish TimesIreland News Corpus",
+        "description": "24 Years of Ireland News from 1996 to 2019"
+    },
+    {
+        "name": "News Headlines Dataset for Sarcasm Detection",
+        "description": "High quality dataset with Sarcastic and Non-sarcastic news headlines."
+    },
+    {
+        "name": "Enron Corpus",
+        "description": "Emails from employees atEnronorganized into folders."
+    },
+    {
+        "name": "Ling-Spam Dataset",
+        "description": "Corpus containing both legitimate andspamemails."
+    },
+    {
+        "name": "SMS Spam Collection Dataset",
+        "description": "Collected SMS spam messages."
+    },
+    {
+        "name": "Twenty Newsgroups Dataset",
+        "description": "Messages from 20 different newsgroups."
+    },
+    {
+        "name": "Spambase Dataset",
+        "description": "Spam emails."
+    },
+    {
+        "name": "MovieTweetings",
+        "description": "Movie rating dataset based on public and well-structured tweets"
+    },
+    {
+        "name": "Twitter100k",
+        "description": "Pairs of images and tweets"
+    },
+    {
+        "name": "Sentiment140",
+        "description": "Tweet data from 2009 including original text, time stamp, user and sentiment."
+    },
+    {
+        "name": "ASU Twitter Dataset",
+        "description": "Twitter network data, not actual tweets. Shows connections between a large number of users."
+    },
+    {
+        "name": "SNAP Social Circles: Twitter Database",
+        "description": "Large Twitter network data."
+    },
+    {
+        "name": "Twitter Dataset for Arabic Sentiment Analysis",
+        "description": "Arabic tweets."
+    },
+    {
+        "name": "Buzz in Social Media Dataset",
+        "description": "Data from Twitter and Tom's Hardware. This dataset focuses on specific buzz topics being discussed on those sites."
+    },
+    {
+        "name": "Paraphrase and Semantic Similarity in Twitter (PIT)",
+        "description": "This dataset focuses on whether tweets have (almost) same meaning/information or not. Manually labeled."
+    },
+    {
+        "name": "Geoparse Twitter benchmark dataset",
+        "description": "This dataset contains tweets during different news events in different countries. Manually labeled location mentions."
+    },
+    {
+        "name": "Sarcasm, Perceived and Intended, by Reactive Supervision (SPIRS)",
+        "description": "Intended and perceived sarcastic tweets along with their context collected using reactive supervision; an equal number of negative (non-sarcastic) samples"
+    },
+    {
+        "name": "Dutch Social media collection",
+        "description": "This dataset contains COVID-19 tweets made by Dutch speakers or users from Netherlands. The data has been machine labeled"
+    },
+    {
+        "name": "ReactionGIF dataset",
+        "description": "A dataset of 30K tweets and their GIF reactions"
+    },
+    {
+        "name": "NPS Chat Corpus",
+        "description": "Posts from age-specific online chat rooms."
+    },
+    {
+        "name": "Twitter Triple Corpus",
+        "description": "A-B-A triples extracted from Twitter."
+    },
+    {
+        "name": "UseNet Corpus",
+        "description": "UseNet forum postings."
+    },
+    {
+        "name": "NUS SMS Corpus",
+        "description": "SMS messages collected between two users, with timing analysis."
+    },
+    {
+        "name": "Reddit All Comments Corpus",
+        "description": "All Reddit comments (as of 2015)."
+    },
+    {
+        "name": "Ubuntu Dialogue Corpus",
+        "description": "Dialogues extracted from Ubuntu chat stream on IRC."
+    },
+    {
+        "name": "Dialog State Tracking Challenge",
+        "description": "The Dialog State Tracking Challenges 2 & 3 (DSTC2&3) were research challenge focused on improving the state of the art in tracking the state of spoken dialog systems."
+    },
+    {
+        "name": "Clinc-150",
+        "description": "Single-turn utterances collected fromAmazon Mechanical Turk. 150 classification \"intent\" categories, and additional data for \"out-of-scope\" utterances."
+    },
+    {
+        "name": "FreeLaw",
+        "description": "Filtered data from Court Listener, part of the FreeLaw project."
+    },
+    {
+        "name": "Pile of Law",
+        "description": "Corpus of legal and administrative data"
+    },
+    {
+        "name": "Caselaw Access Project",
+        "description": "All official, book-published state and federal United States case law — every volume or case designated as an official report of decisions by a court within the United States."
+    },
+    {
+        "name": "Hansard French-English",
+        "description": "TheCanadian Hansardrecords."
+    },
+    {
+        "name": "Web of Science Dataset",
+        "description": "Hierarchical Datasets for Text Classification"
+    },
+    {
+        "name": "Legal Case Reports",
+        "description": "Federal Court of Australiacases from 2006 to 2009."
+    },
+    {
+        "name": "Blogger Authorship Corpus",
+        "description": "Blog entries of 19,320 people from blogger.com."
+    },
+    {
+        "name": "Social Structure of Facebook Networks",
+        "description": "Large dataset of the social structure of Facebook."
+    },
+    {
+        "name": "Dataset for the Machine Comprehension of Text",
+        "description": "Stories and associated questions for testing comprehension of text."
+    },
+    {
+        "name": "The Penn Treebank Project",
+        "description": "Naturally occurring text annotated for linguistic structure."
+    },
+    {
+        "name": "Web 1T 5-gram",
+        "description": "Text from webpages."
+    },
+    {
+        "name": "DEXTER Dataset",
+        "description": "Task given is to determine, from features given, which articles are about corporate acquisitions."
+    },
+    {
+        "name": "Google Books N-grams",
+        "description": "N-gramsfrom a very large corpus of books"
+    },
+    {
+        "name": "Personae Corpus",
+        "description": "Collected for experiments in Authorship Attribution and Personality Prediction. Consists of 145 Dutch-language essays."
+    },
+    {
+        "name": "PushShift",
+        "description": "Archives of social media websites, includingReddit,Twitter, andHackernews."
+    },
+    {
+        "name": "SEC Filings",
+        "description": "EDGAR | Company Filings"
+    },
+    {
+        "name": "CNAE-9 Dataset",
+        "description": "Categorization task for free text descriptions of Brazilian companies."
+    },
+    {
+        "name": "Sentiment Labeled Sentences Dataset",
+        "description": "3000 sentiment labeled sentences."
+    },
+    {
+        "name": "BlogFeedback Dataset",
+        "description": "Dataset to predict the number of comments a post will receive based on features of that post."
+    },
+    {
+        "name": "PubMed Central",
+        "description": "PubMed® comprises more than 35 million citations for biomedical literature from MEDLINE, life science journals, and online books."
+    },
+    {
+        "name": "USPTO",
+        "description": "The United States Patent and Trademark Office"
+    },
+    {
+        "name": "PhilPapers",
+        "description": "Open access collection of philosophy publications"
+    },
+    {
+        "name": "Book Corpus",
+        "description": "A popular large-scale text corpus."
+    },
+    {
+        "name": "Stanford Natural Language Inference (SNLI) Corpus",
+        "description": "Image captions matched with newly constructed sentences to form entailment, contradiction, or neutral pairs."
+    },
+    {
+        "name": "DSL Corpus Collection (DSLCC)",
+        "description": "A multilingual collection of short excerpts of journalistic texts in similar languages and dialects."
+    },
+    {
+        "name": "Urban DictionaryDataset",
+        "description": "Corpus of words, votes and definitions"
+    },
+    {
+        "name": "T-REx",
+        "description": "Wikipediaabstracts aligned withWikidataentities"
+    },
+    {
+        "name": "General Language Understanding Evaluation (GLUE)",
+        "description": "Benchmark of nine tasks"
+    },
+    {
+        "name": "Contract Understanding Atticus Dataset (CUAD) (formerly known as Atticus Open Contract Dataset (AOK))",
+        "description": "Dataset of legal contracts with rich expert annotations"
+    },
+    {
+        "name": "Vietnamese Image Captioning Dataset (UIT-ViIC)",
+        "description": "Vietnamese Image Captioning Dataset"
+    },
+    {
+        "name": "Vietnamese Names annotated with Genders (UIT-ViNames)",
+        "description": "Vietnamese Names annotated with Genders"
+    },
+    {
+        "name": "Vietnamese Constructive and Toxic Speech Detection Dataset (UIT-ViCTSD)",
+        "description": "Vietnamese Constructive and Toxic Speech Detection Dataset"
+    },
+    {
+        "name": "PG-19",
+        "description": "A set of books extracted from the Project Gutenberg books library"
+    },
+    {
+        "name": "Deepmind Mathematics",
+        "description": "Mathematical question and answer pairs."
+    },
+    {
+        "name": "Anna's Archive",
+        "description": "A comprehensive archive of published books and papers"
+    },
+    {
+        "name": "Switchboard-1",
+        "description": "Conversational speech over telephone."
+    },
+    {
+        "name": "Hub5'00",
+        "description": "Conversational speech over telephone."
+    },
+    {
+        "name": "Zero Resource Speech Challenge 2015",
+        "description": "Spontaneous speech (English), Read speech (Xitsonga)."
+    },
+    {
+        "name": "Parkinson Speech Dataset",
+        "description": "Multiple recordings of people with and without Parkinson's Disease."
+    },
+    {
+        "name": "Spoken Arabic Digits",
+        "description": "Spoken Arabic digits from 44 male and 44 female."
+    },
+    {
+        "name": "ISOLET Dataset",
+        "description": "Spoken letter names."
+    },
+    {
+        "name": "Japanese Vowels Dataset",
+        "description": "Nine male speakers uttered two Japanese vowels successively."
+    },
+    {
+        "name": "Parkinson's Telemonitoring Dataset",
+        "description": "Multiple recordings of people with and without Parkinson's Disease."
+    },
+    {
+        "name": "TIMIT",
+        "description": "Recordings of 630 speakers of eight major dialects of American English, each reading ten phonetically rich sentences."
+    },
+    {
+        "name": "Arabic Speech Corpus",
+        "description": "A single-speaker,Modern Standard Arabic(MSA) speech corpus with phonetic and orthographic transcripts aligned to phoneme level."
+    },
+    {
+        "name": "Common Voice",
+        "description": "A public domain database ofcrowdsourceddata across a wide range of dialects."
+    },
+    {
+        "name": "LJSpeech",
+        "description": "A single-speaker corpus of English public-domainaudiobookrecordings, split into short clips at punctuation marks."
+    },
+    {
+        "name": "Arabic Speech Commands Dataset",
+        "description": "Collected from 30 contributors and grouped into 40 keywords."
+    },
+    {
+        "name": "Geographic Origin of Music Data Set",
+        "description": "Audio features of music samples from different locations."
+    },
+    {
+        "name": "Million Song Dataset",
+        "description": "Audio features from one million different songs."
+    },
+    {
+        "name": "MUSDB18",
+        "description": "Multi-track popular music recordings"
+    },
+    {
+        "name": "Free Music Archive",
+        "description": "Audio underCreative Commonsfrom 100k songs (343 days, 1TiB) with a hierarchy of 161 genres, metadata, user data, free-form text."
+    },
+    {
+        "name": "Bach Choral Harmony Dataset",
+        "description": "Bach chorale chords."
+    },
+    {
+        "name": "UrbanSound",
+        "description": "Labeled sound recordings of sounds like air conditioners, car horns and children playing."
+    },
+    {
+        "name": "AudioSet",
+        "description": "10-second sound snippets from YouTube videos, and an ontology of over 500 labels."
+    },
+    {
+        "name": "Bird Audio Detection challenge",
+        "description": "Audio from environmental monitoring stations, plus crowdsourced recordings"
+    },
+    {
+        "name": "WSJ0 Hipster Ambient Mixtures",
+        "description": "Audio from WSJ0 mixed with noise recorded in theSan Francisco Bay Area"
+    },
+    {
+        "name": "Clotho",
+        "description": "4,981 audio samples of 15 to 30 seconds long, each audio sample having five different captions of eight to 20 words long."
+    },
+    {
+        "name": "Pro Sound Effects",
+        "description": "Private dataset of 1.27 million professionally recorded sound effects in 672 categories – curated and ready for AI training, testing, and commercial deployment"
+    },
+    {
+        "name": "Witty Worm Dataset",
+        "description": "Dataset detailing the spread of theWitty wormand the infected computers."
+    },
+    {
+        "name": "Cuff-Less Blood Pressure Estimation Dataset",
+        "description": "Cleaned vital signals from human patients which can be used to estimate blood pressure."
+    },
+    {
+        "name": "Gas Sensor Array Drift Dataset",
+        "description": "Measurements from 16 chemical sensors utilized in simulations for drift compensation."
+    },
+    {
+        "name": "Servo Dataset",
+        "description": "Data covering the nonlinear relationships observed in a servo-amplifier circuit."
+    },
+    {
+        "name": "UJIIndoorLoc-Mag Dataset",
+        "description": "Indoor localization database to test indoor positioning systems. Data is magnetic field based."
+    },
+    {
+        "name": "Sensorless Drive Diagnosis Dataset",
+        "description": "Electrical signals from motors with defective components."
+    },
+    {
+        "name": "Wearable Computing: Classification of Body Postures and Movements (PUC-Rio)",
+        "description": "People performing five standard actions while wearing motion trackers."
+    },
+    {
+        "name": "Gesture Phase Segmentation Dataset",
+        "description": "Features extracted from video of people doing various gestures."
+    },
+    {
+        "name": "Vicon Physical Action Data Set Dataset",
+        "description": "10 normal and 10 aggressive physical actions that measure the human activity tracked by a 3D tracker."
+    },
+    {
+        "name": "Daily and Sports Activities Dataset",
+        "description": "Motor sensor data for 19 daily and sports activities."
+    },
+    {
+        "name": "Human Activity Recognition Using Smartphones Dataset",
+        "description": "Gyroscope and accelerometer data from people wearing smartphones and performing normal actions."
+    },
+    {
+        "name": "Australian Sign Language Signs",
+        "description": "Australian sign language signs captured by motion-tracking gloves."
+    },
+    {
+        "name": "Weight Lifting Exercises monitored with Inertial Measurement Units",
+        "description": "Five variations of the biceps curl exercise monitored with IMUs."
+    },
+    {
+        "name": "sEMG for Basic Hand movements Dataset",
+        "description": "Two databases of surface electromyographic signals of 6 hand movements."
+    },
+    {
+        "name": "REALDISP Activity Recognition Dataset",
+        "description": "Evaluate techniques dealing with the effects of sensor displacement in wearable activity recognition."
+    },
+    {
+        "name": "Heterogeneity Activity Recognition Dataset",
+        "description": "Data from multiple different smart devices for humans performing various activities."
+    },
+    {
+        "name": "Indoor User Movement Prediction from RSS Data",
+        "description": "Temporal wireless network data that can be used to track the movement of people in an office."
+    },
+    {
+        "name": "PAMAP2 Physical Activity Monitoring Dataset",
+        "description": "18 different types of physical activities performed by 9 subjects wearing 3 IMUs."
+    },
+    {
+        "name": "OPPORTUNITY Activity Recognition Dataset",
+        "description": "Human Activity Recognition from wearable, object, and ambient sensors is a dataset devised to benchmark human activity recognition algorithms."
+    },
+    {
+        "name": "Real World Activity Recognition Dataset",
+        "description": "Human Activity Recognition from wearable devices. Distinguishes between seven on-body device positions and comprises six different kinds of sensors."
+    },
+    {
+        "name": "Toronto Rehab Stroke Pose Dataset",
+        "description": "3D human pose estimates (Kinect) of stroke patients and healthy participants performing a set of tasks using a stroke rehabilitation robot."
+    },
+    {
+        "name": "Corpus of Social Touch (CoST)",
+        "description": "7805 gesture captures of 14 different social touch gestures performed by 31 subjects. The gestures were performed in three variations: gentle, normal and rough, on a pressure sensor grid wrapped around a mannequin arm."
+    },
+    {
+        "name": "Wine Dataset",
+        "description": "Chemical analysis of wines grown in the same region in Italy but derived from three different cultivars."
+    },
+    {
+        "name": "Combined Cycle Power Plant Data Set",
+        "description": "Data from various sensors within a power plant running for 6 years."
+    },
+    {
+        "name": "HIGGS Dataset",
+        "description": "Monte Carlo simulations of particle accelerator collisions."
+    },
+    {
+        "name": "HEPMASS Dataset",
+        "description": "Monte Carlo simulations of particle accelerator collisions. Goal is to separate the signal from noise."
+    },
+    {
+        "name": "Yacht Hydrodynamics Dataset",
+        "description": "Yacht performance based on dimensions."
+    },
+    {
+        "name": "Robot Execution Failures Dataset",
+        "description": "5 data sets that center around robotic failure to execute common tasks."
+    },
+    {
+        "name": "Pittsburgh Bridges Dataset",
+        "description": "Design description is given in terms of several properties of various bridges."
+    },
+    {
+        "name": "Automobile Dataset",
+        "description": "Data about automobiles, their insurance risk, and their normalized losses."
+    },
+    {
+        "name": "Auto MPG Dataset",
+        "description": "MPG data for cars."
+    },
+    {
+        "name": "Energy Efficiency Dataset",
+        "description": "Heating and cooling requirements given as a function of building parameters."
+    },
+    {
+        "name": "Airfoil Self-Noise Dataset",
+        "description": "A series of aerodynamic and acoustic tests of two and three-dimensional airfoil blade sections."
+    },
+    {
+        "name": "Challenger USA Space Shuttle O-Ring Dataset",
+        "description": "Attempt to predict O-ring problems given past Challenger data."
+    },
+    {
+        "name": "Statlog (Shuttle) Dataset",
+        "description": "NASA space shuttle datasets."
+    },
+    {
+        "name": "Volcanoes on Venus – JARtool experiment Dataset",
+        "description": "Venus images returned by the Magellan spacecraft."
+    },
+    {
+        "name": "MAGIC Gamma Telescope Dataset",
+        "description": "Monte Carlo generated high-energy gamma particle events."
+    },
+    {
+        "name": "Solar Flare Dataset",
+        "description": "Measurements of the number of certain types of solar flare events occurring in a 24-hour period."
+    },
+    {
+        "name": "CAMELS Multifield Dataset",
+        "description": "2D maps and 3D grids from thousands of N-body and state-of-the-art hydrodynamic simulations spanning a broad range in the value of the cosmological and astrophysical parameters"
+    },
+    {
+        "name": "Volcanoes of the World",
+        "description": "Volcanic eruption data for all known volcanic events on earth."
+    },
+    {
+        "name": "Seismic-bumps Dataset",
+        "description": "Seismic activities from a coal mine."
+    },
+    {
+        "name": "CAMELS-US",
+        "description": "Catchment hydrology dataset with hydrometeorological timeseries and various attributes"
+    },
+    {
+        "name": "CAMELS-Chile",
+        "description": "Catchment hydrology dataset with hydrometeorological timeseries and various attributes"
+    },
+    {
+        "name": "CAMELS-Brazil",
+        "description": "Catchment hydrology dataset with hydrometeorological timeseries and various attributes"
+    },
+    {
+        "name": "CAMELS-GB",
+        "description": "Catchment hydrology dataset with hydrometeorological timeseries and various attributes"
+    },
+    {
+        "name": "CAMELS-Australia",
+        "description": "Catchment hydrology dataset with hydrometeorological timeseries and various attributes"
+    },
+    {
+        "name": "LamaH-CE",
+        "description": "Catchment hydrology dataset with hydrometeorological timeseries and various attributes"
+    },
+    {
+        "name": "Concrete Compressive Strength Dataset",
+        "description": "Dataset of concrete properties and compressive strength."
+    },
+    {
+        "name": "Concrete Slump Test Dataset",
+        "description": "Concrete slump flow given in terms of properties."
+    },
+    {
+        "name": "Musk Dataset",
+        "description": "Predict if a molecule, given the features, will be a musk or a non-musk."
+    },
+    {
+        "name": "Steel Plates Faults Dataset",
+        "description": "Steel plates of 7 different types."
+    },
+    {
+        "name": "Noble Metal Monometallic Nanoparticles Datasets",
+        "description": "Processing and structural features of monometallic nanoparticles, labels being formation energy."
+    },
+    {
+        "name": "Noble Metal Bimetallic Nanoparticles Datasets",
+        "description": "Processing and structural features of bimetallic nanoparticles, labels being formation energy."
+    },
+    {
+        "name": "AuPdPt Trimetallic Nanoparticles Dataset",
+        "description": "Processing and structural features of AuPdPt nanoparticles, labels being formation energy."
+    },
+    {
+        "name": "Age Dataset",
+        "description": "A structured general-purpose dataset on life, work, and death of 1.22 million distinguished people. Public domain."
+    },
+    {
+        "name": "Synthetic Fundus Dataset[266]",
+        "description": "Photorealistic retinal images and vessel segmentations. Public domain."
+    },
+    {
+        "name": "EEG Database",
+        "description": "Study to examine EEG correlates of genetic predisposition to alcoholism."
+    },
+    {
+        "name": "P300 Interface Dataset",
+        "description": "Data from nine subjects collected using P300-based brain-computer interface for disabled subjects."
+    },
+    {
+        "name": "Heart Disease Data Set",
+        "description": "Attributed of patients with and without heart disease."
+    },
+    {
+        "name": "Breast Cancer Wisconsin (Diagnostic) Dataset",
+        "description": "Dataset of features of breast masses. Diagnoses by physician is given."
+    },
+    {
+        "name": "National Survey on Drug Use and Health",
+        "description": "Large scale survey on health and drug use in the United States."
+    },
+    {
+        "name": "Lung Cancer Dataset",
+        "description": "Lung cancer dataset without attribute definitions"
+    },
+    {
+        "name": "Arrhythmia Dataset",
+        "description": "Data for a group of patients, of which some have cardiac arrhythmia."
+    },
+    {
+        "name": "Diabetes 130-US hospitals for years 1999–2008 Dataset",
+        "description": "9 years of readmission data across 130 US hospitals for patients with diabetes."
+    },
+    {
+        "name": "Diabetic Retinopathy Debrecen Dataset",
+        "description": "Features extracted from images of eyes with and without diabetic retinopathy."
+    },
+    {
+        "name": "Diabetic Retinopathy Messidor Dataset",
+        "description": "Methods to evaluate segmentation and indexing techniques in the field of retinal ophthalmology (MESSIDOR)"
+    },
+    {
+        "name": "Liver Disorders Dataset",
+        "description": "Data for people with liver disorders."
+    },
+    {
+        "name": "Thyroid Disease Dataset",
+        "description": "10 databases of thyroid disease patient data."
+    },
+    {
+        "name": "Mesothelioma Dataset",
+        "description": "Mesothelioma patient data."
+    },
+    {
+        "name": "Parkinson's Vision-Based Pose Estimation Dataset",
+        "description": "2D human pose estimates of Parkinson's patients performing a variety of tasks."
+    },
+    {
+        "name": "KEGG Metabolic Reaction Network (Undirected) Dataset",
+        "description": "Network of metabolic pathways. A reaction network and arelation networkare given."
+    },
+    {
+        "name": "AlphaDent - Dataset of teeth pathologies",
+        "description": "Intraoral DSLR photography with high resolution (>5000x3000 px)"
+    },
+    {
+        "name": "Modified Human Sperm Morphology Analysis Dataset (MHSMA)",
+        "description": "Human sperm images from 235 patients with male factor infertility, labeled for normal or abnormal sperm acrosome, head, vacuole, and tail."
+    },
+    {
+        "name": "Abalone Dataset",
+        "description": "Physical measurements of Abalone. Weather patterns and location are also given."
+    },
+    {
+        "name": "Zoo Dataset",
+        "description": "Artificial dataset covering 7 classes of animals."
+    },
+    {
+        "name": "Demospongiae Dataset",
+        "description": "Data about marine sponges."
+    },
+    {
+        "name": "Farm animals data",
+        "description": "PLF data inventory (cows, pigs; location, acceleration, etc.)."
+    },
+    {
+        "name": "Splice-junction Gene Sequences Dataset",
+        "description": "Primate splice-junction gene sequences (DNA) with associated imperfect domain theory."
+    },
+    {
+        "name": "Mice Protein Expression Dataset",
+        "description": "Expression levels of 77 proteins measured in the cerebral cortex of mice."
+    },
+    {
+        "name": "UCI Mushroom Dataset",
+        "description": "Mushroom attributes and classification."
+    },
+    {
+        "name": "Secondary Mushroom Dataset",
+        "description": "Mushroom attributes and classification"
+    },
+    {
+        "name": "Forest Fires Dataset",
+        "description": "Forest fires and their properties."
+    },
+    {
+        "name": "Iris Dataset",
+        "description": "Three types of iris plants are described by 4 different attributes."
+    },
+    {
+        "name": "Plant Species Leaves Dataset",
+        "description": "Sixteen samples of leaf each of one-hundred plant species."
+    },
+    {
+        "name": "Soybean Dataset",
+        "description": "Database of diseased soybean plants."
+    },
+    {
+        "name": "Seeds Dataset",
+        "description": "Measurements of geometrical properties of kernels belonging to three different varieties of wheat."
+    },
+    {
+        "name": "Covertype Dataset",
+        "description": "Data for predicting forest cover type strictly from cartographic variables."
+    },
+    {
+        "name": "Abscisic Acid Signaling Network Dataset",
+        "description": "Data for a plant signaling network. Goal is to determine set of rules that governs the network."
+    },
+    {
+        "name": "Folio Dataset",
+        "description": "20 photos of leaves for each of 32 species."
+    },
+    {
+        "name": "Oxford Flower Dataset",
+        "description": "17 category dataset of flowers."
+    },
+    {
+        "name": "Plant Seedlings Dataset",
+        "description": "12 category dataset of plant seedlings."
+    },
+    {
+        "name": "Fruits-360",
+        "description": "Database with images of 251 fruits, vegetables, nuts and seeds."
+    },
+    {
+        "name": "Weed-ID.App",
+        "description": "Database with 1,025 species, 13,500+ images, and 120,000+ characteristics"
+    },
+    {
+        "name": "CottonWeedDet3 Dataset",
+        "description": "A 3-class weed detection dataset for cotton cropping systems"
+    },
+    {
+        "name": "Ecoli Dataset",
+        "description": "Protein localization sites."
+    },
+    {
+        "name": "MicroMass Dataset",
+        "description": "Identification of microorganisms from mass-spectrometry data."
+    },
+    {
+        "name": "Yeast Dataset",
+        "description": "Predictions of Cellular localization sites of proteins."
+    },
+    {
+        "name": "Tox21 Dataset",
+        "description": "Prediction of outcome of biological assays."
+    },
+    {
+        "name": "Numenta Anomaly Benchmark (NAB)",
+        "description": "Data are ordered, timestamped, single-valued metrics. All data files contain anomalies, unless otherwise noted."
+    },
+    {
+        "name": "Skoltech Anomaly Benchmark (SKAB)",
+        "description": "Each file represents a single experiment and contains a single anomaly. The dataset represents a multivariate time series collected from the sensors installed on the testbed."
+    },
+    {
+        "name": "On the Evaluation of Unsupervised Outlier Detection: Measures, Datasets, and an Empirical Study",
+        "description": "Most data files are adapted from UCI Machine Learning Repository data, some are collected from the literature."
+    },
+    {
+        "name": "Secure Water Treatment (SWaT)",
+        "description": "Data collected from a six-stage SWaT testbed. Contains data with normal conditions and anomaly (attack) conditions"
+    },
+    {
+        "name": "DBpedia Neural Question Answering (DBNQA) Dataset",
+        "description": "A large collection of Question to SPARQL specially design for Open Domain Neural Question Answering over DBpedia Knowledgebase."
+    },
+    {
+        "name": "Vietnamese Question Answering Dataset (UIT-ViQuAD)",
+        "description": "A large collection of Vietnamese questions for evaluating MRC models."
+    },
+    {
+        "name": "Vietnamese Multiple-Choice Machine Reading Comprehension Corpus(ViMMRC)",
+        "description": "A collection of Vietnamese multiple-choice questions for evaluating MRC models."
+    },
+    {
+        "name": "Open-Domain Question Answering Goes Conversational via Question Rewriting",
+        "description": "An end-to-end open-domain question answering."
+    },
+    {
+        "name": "UnifiedQA",
+        "description": "Question-answer data"
+    },
+    {
+        "name": "Taskmaster",
+        "description": "3 datasets with >55,000 spoken and written task-oriented dialogs in several domains.[347]"
+    },
+    {
+        "name": "DrRepair",
+        "description": "Labeled dataset for program repair."
+    },
+    {
+        "name": "Super-NaturalInstructions",
+        "description": "Tasks specified in natural language."
+    },
+    {
+        "name": "LAMBADA",
+        "description": "Narrative passages where the last word is omitted."
+    },
+    {
+        "name": "FLAN",
+        "description": "Instruction tuning data, with a mix of zero-shot, few-shot and chain-of-thought templates."
+    },
+    {
+        "name": "MITRE ATTACK",
+        "description": "The ATT&CK is a globally-accessible knowledge base of adversary tactics and techniques."
+    },
+    {
+        "name": "CAPEC",
+        "description": "Common Attack Pattern Enumeration and Classification"
+    },
+    {
+        "name": "CVE",
+        "description": "CVE is a list of publicly disclosed cybersecurity vulnerabilities that is free to search, use, and incorporate into products and services."
+    },
+    {
+        "name": "CWE",
+        "description": "Common Weakness Enumeration data."
+    },
+    {
+        "name": "MalwareTextDB",
+        "description": "Annotated database of malware texts."
+    },
+    {
+        "name": "USENIX Security Symposium proceedings",
+        "description": "Collection of security proceedings from USENIX Security Symposium – technical sessions from 1995 to 2022."
+    },
+    {
+        "name": "APTNotes",
+        "description": "Collection of public documents, whitepapers and articles about APT campaigns. All the documents are publicly available data."
+    },
+    {
+        "name": "arXiv Cryptography and Security papers",
+        "description": "Collection of articles about cybersecurity"
+    },
+    {
+        "name": "Security eBooks for free",
+        "description": "Small collection of security eBooks, and security presentations publicly available."
+    },
+    {
+        "name": "National Cyber Security strategy repository",
+        "description": "Repository of worldwide strategy documents about cybersecurity."
+    },
+    {
+        "name": "Cyber Security Natural Language Processing",
+        "description": "Data about cybersecurity strategies from more than 75 countries."
+    },
+    {
+        "name": "APT Reports collection",
+        "description": "Sample of APT reports, malware, technology, and intelligence collection"
+    },
+    {
+        "name": "Offensive Language Identification Dataset (OLID)",
+        "description": ""
+    },
+    {
+        "name": "Cyber reports from the National Cyber Security Centre",
+        "description": ""
+    },
+    {
+        "name": "APT reports by Kaspersky",
+        "description": ""
+    },
+    {
+        "name": "The cyberwire",
+        "description": ""
+    },
+    {
+        "name": "Databreaches news",
+        "description": ""
+    },
+    {
+        "name": "Cybernews",
+        "description": ""
+    },
+    {
+        "name": "Bleepingcomputer",
+        "description": ""
+    },
+    {
+        "name": "Therecord",
+        "description": ""
+    },
+    {
+        "name": "Hackread",
+        "description": ""
+    },
+    {
+        "name": "Securelist",
+        "description": ""
+    },
+    {
+        "name": "Stucco project",
+        "description": "The Stucco project collects data not typically integrated into security systems."
+    },
+    {
+        "name": "Farsightsecurity",
+        "description": "Website with technical information, reports, and more about security topics."
+    },
+    {
+        "name": "Schneier",
+        "description": "Website with academic papers about security topics."
+    },
+    {
+        "name": "Trendmicro",
+        "description": "Website with research, news, and perspectives bout security topics."
+    },
+    {
+        "name": "The Hacker News",
+        "description": "News about cybersecurity topics."
+    },
+    {
+        "name": "Krebsonsecurity",
+        "description": "Security news and investigation"
+    },
+    {
+        "name": "Mitre Defend",
+        "description": "Matrix of Defend artifacts"
+    },
+    {
+        "name": "Mitre Atlas",
+        "description": "Mitre Atlas is a knowledge base of adversary tactics, techniques, and case studies for machine learning (ML) systems based on real-world observations."
+    },
+    {
+        "name": "Mitre Engage",
+        "description": "MITRE Engage is a framework for planning and discussing adversary engagement operations that empowers you to engage your adversaries and achieve your cybersecurity goals."
+    },
+    {
+        "name": "Hacking Tutorials",
+        "description": ""
+    },
+    {
+        "name": "TCFD reports",
+        "description": "Database of company reports that include TCFD-related disclosures."
+    },
+    {
+        "name": "Corporate Social Responsibility Reports",
+        "description": "A listing of responsibility reports on the internet."
+    },
+    {
+        "name": "The Intergovernmental Panel on Climate Change (IPCC)",
+        "description": "A collection of comprehensive assessment reports about knowledge on climate change, its causes, potential impacts and response options"
+    },
+    {
+        "name": "Alliance for Research on Corporate Sustainability",
+        "description": ""
+    },
+    {
+        "name": "ESG corpus: Knowledge Hub of the Accounting for Sustainability",
+        "description": ""
+    },
+    {
+        "name": "CLIMATE-FEVER",
+        "description": "A dataset adopting the FEVER methodology that consists of 1,535 real-world claims regarding climate-change collected on the internet."
+    },
+    {
+        "name": "Climate News dataset",
+        "description": "A dataset for NLP and climate change media researchers"
+    },
+    {
+        "name": "Climatext",
+        "description": "Climatext is a dataset for sentence-based climate change topic detection."
+    },
+    {
+        "name": "GreenBiz",
+        "description": "Collection of articles and news about climate and sustainability"
+    },
+    {
+        "name": "Top research pre-prints in climate and sustainability",
+        "description": "List of pre-prints from researchers in the reuters hot list"
+    },
+    {
+        "name": "ARCS",
+        "description": ""
+    },
+    {
+        "name": "GreenBiz",
+        "description": "Website with articles about climate and sustainability"
+    },
+    {
+        "name": "CSRWIRE",
+        "description": ""
+    },
+    {
+        "name": "CDP",
+        "description": "Articles aboutclimate,water, andforests"
+    },
+    {
+        "name": "The Stack",
+        "description": "A 3.1 TB dataset consisting of permissively licensed source code in 30 programming languages."
+    },
+    {
+        "name": "LEMUR Neural Network Dataset",
+        "description": "The structured repository of standardized neural network models designed to facilitate AutoML tasks and model analysis with LLMs"
+    },
+    {
+        "name": "GitHub repositories",
+        "description": ""
+    },
+    {
+        "name": "IBM Public GitHub repositories",
+        "description": ""
+    },
+    {
+        "name": "RedHat Public GitHub repositories",
+        "description": ""
+    },
+    {
+        "name": "StackExchange Public Archive.org files",
+        "description": ""
+    },
+    {
+        "name": "Gitlab Public repositories",
+        "description": ""
+    },
+    {
+        "name": "Ansible Collections public repositories",
+        "description": ""
+    },
+    {
+        "name": "CodeParrot GitHub Code Dataset",
+        "description": ""
+    },
+    {
+        "name": "OKD",
+        "description": "The Community Distribution of Kubernetes that powers Red Hat OpenShift"
+    },
+    {
+        "name": "OpenShift",
+        "description": "The developer and operations friendly Kubernetes distro"
+    },
+    {
+        "name": "Kubernetes",
+        "description": ""
+    },
+    {
+        "name": "Red Hat Developer",
+        "description": "GitHub home of the Red Hat Developer program"
+    },
+    {
+        "name": "Red HatWorkshops",
+        "description": ""
+    },
+    {
+        "name": "Kubernetes SIGs",
+        "description": ""
+    },
+    {
+        "name": "Konveyor",
+        "description": ""
+    },
+    {
+        "name": "RedHat Marketplace",
+        "description": ""
+    },
+    {
+        "name": "Redhat blog",
+        "description": ""
+    },
+    {
+        "name": "Kubernetes io",
+        "description": ""
+    },
+    {
+        "name": "Docs Openshift",
+        "description": ""
+    },
+    {
+        "name": "cncf io",
+        "description": ""
+    },
+    {
+        "name": "Kubernetes presentations",
+        "description": "List of publicly available Kubernetes presentations"
+    },
+    {
+        "name": "Red Hat Open Innovation Labs",
+        "description": ""
+    },
+    {
+        "name": "Red Hat Demos",
+        "description": ""
+    },
+    {
+        "name": "Red Hat OpenShift Online",
+        "description": ""
+    },
+    {
+        "name": "Software Collections",
+        "description": ""
+    },
+    {
+        "name": "Red Hat Insights",
+        "description": ""
+    },
+    {
+        "name": "Red Hat Government",
+        "description": ""
+    },
+    {
+        "name": "Red Hat Consulting",
+        "description": ""
+    },
+    {
+        "name": "Red Hat Communities of Practice",
+        "description": ""
+    },
+    {
+        "name": "Red Hat Partner Tech",
+        "description": ""
+    },
+    {
+        "name": "Red Hat Documentation",
+        "description": ""
+    },
+    {
+        "name": "IBM",
+        "description": ""
+    },
+    {
+        "name": "IBM Cloud",
+        "description": ""
+    },
+    {
+        "name": "Build Lab Team",
+        "description": ""
+    },
+    {
+        "name": "Terraform IBM Modules",
+        "description": ""
+    },
+    {
+        "name": "Cloud Schematics",
+        "description": ""
+    },
+    {
+        "name": "OCP Power Demos",
+        "description": ""
+    },
+    {
+        "name": "IBM App Modernization",
+        "description": ""
+    },
+    {
+        "name": "Kubernetes OperatorHub",
+        "description": ""
+    },
+    {
+        "name": "Cloud Native Computing Foundation (CNCF)",
+        "description": ""
+    },
+    {
+        "name": "Operator Framework",
+        "description": ""
+    },
+    {
+        "name": "GitHub repositories referenced in artifacthub.io",
+        "description": ""
+    },
+    {
+        "name": "Red Hat Communities of Practice",
+        "description": ""
+    },
+    {
+        "name": "Red Hat partner",
+        "description": ""
+    },
+    {
+        "name": "IBM Repositories",
+        "description": ""
+    },
+    {
+        "name": "Build Lab Team",
+        "description": ""
+    },
+    {
+        "name": "Operator Framework",
+        "description": ""
+    },
+    {
+        "name": "GitHub repositories",
+        "description": ""
+    },
+    {
+        "name": "Red Hat",
+        "description": ""
+    },
+    {
+        "name": "Kubernetes Patterns",
+        "description": ""
+    },
+    {
+        "name": "Kubernetes Deployment & Security Patterns",
+        "description": ""
+    },
+    {
+        "name": "Kubernetes for Full-Stack Developers",
+        "description": ""
+    },
+    {
+        "name": "Load Balancer Cloudwatch Metrics",
+        "description": ""
+    },
+    {
+        "name": "Dynatrace",
+        "description": ""
+    },
+    {
+        "name": "AIOps Challenge 2020 Data",
+        "description": ""
+    },
+    {
+        "name": "Loghub",
+        "description": ""
+    },
+    {
+        "name": "HTML Pages",
+        "description": ""
+    },
+    {
+        "name": "Opensift ebooks",
+        "description": ""
+    },
+    {
+        "name": "Kubernetes ebooks",
+        "description": ""
+    },
+    {
+        "name": "Kubernetes for Full-Stack Developers",
+        "description": ""
+    },
+    {
+        "name": "List of public and licensed GitHub repositories",
+        "description": ""
+    },
+    {
+        "name": "Dow Jones Index",
+        "description": "Weekly data of stocks from the first and second quarters of 2011."
+    },
+    {
+        "name": "Statlog (Australian Credit Approval)",
+        "description": "Credit card applications either accepted or rejected and attributes about the application."
+    },
+    {
+        "name": "eBay auction data",
+        "description": "Auction data from various eBay.com objects over various length auctions"
+    },
+    {
+        "name": "Statlog (German Credit Data)",
+        "description": "Binary credit classification into \"good\" or \"bad\" with many features"
+    },
+    {
+        "name": "Bank Marketing Dataset",
+        "description": "Data from a large marketing campaign carried out by a large bank ."
+    },
+    {
+        "name": "Istanbul Stock Exchange Dataset",
+        "description": "Several stock indexes tracked for almost two years."
+    },
+    {
+        "name": "Default of Credit Card Clients",
+        "description": "Credit default data for Taiwanese creditors."
+    },
+    {
+        "name": "StockNet",
+        "description": "Stock movement prediction from tweets and historical stock prices"
+    },
+    {
+        "name": "Cloud DataSet",
+        "description": "Data about 1024 different clouds."
+    },
+    {
+        "name": "El Nino Dataset",
+        "description": "Oceanographic and surface meteorological readings taken from a series of buoys positioned throughout the equatorial Pacific."
+    },
+    {
+        "name": "Greenhouse Gas Observing Network Dataset",
+        "description": "Time-series of greenhouse gas concentrations at 2921 grid cells in California created using simulations of the weather."
+    },
+    {
+        "name": "Atmospheric CO2from Continuous Air Samples at Mauna Loa Observatory",
+        "description": "Continuous air samples in Hawaii, USA. 44 years of records."
+    },
+    {
+        "name": "Ionosphere Dataset",
+        "description": "Radar data from the ionosphere. Task is to classify into good and bad radar returns."
+    },
+    {
+        "name": "Ozone Level Detection Dataset",
+        "description": "Two ground ozone level datasets."
+    },
+    {
+        "name": "Adult Dataset",
+        "description": "Census data from 1994 containing demographic features of adults and their income."
+    },
+    {
+        "name": "Census-Income (KDD)",
+        "description": "Weighted census data from the 1994 and 1995Current Population Surveys."
+    },
+    {
+        "name": "IPUMS Census Database",
+        "description": "Census data from the Los Angeles and Long Beach areas."
+    },
+    {
+        "name": "US Census Data 1990",
+        "description": "Partial data from 1990 US census."
+    },
+    {
+        "name": "Bike Sharing Dataset",
+        "description": "Hourly and daily count of rental bikes in a large city."
+    },
+    {
+        "name": "New York City Taxi Trip Data",
+        "description": "Trip data for yellow and green taxis in New York City."
+    },
+    {
+        "name": "Taxi Service Trajectory ECML PKDD",
+        "description": "Trajectories of all taxis in a large city."
+    },
+    {
+        "name": "METR-LA",
+        "description": "Speed from loop detectors in the highway of Los Angeles County."
+    },
+    {
+        "name": "PeMS",
+        "description": "Speed, flow, occupancy and other metrics from loop detectors and other sensors in the freeway of the State of California, USA."
+    },
+    {
+        "name": "Webpages from Common Crawl 2012",
+        "description": "Large collection of webpages and how they are connected via hyperlinks"
+    },
+    {
+        "name": "Internet Advertisements Dataset",
+        "description": "Dataset for predicting if a given image is an advertisement or not."
+    },
+    {
+        "name": "Internet Usage Dataset",
+        "description": "General demographics of internet users."
+    },
+    {
+        "name": "URL Dataset",
+        "description": "120 days of URL data from a large conference."
+    },
+    {
+        "name": "Phishing Websites Dataset",
+        "description": "Dataset of phishing websites."
+    },
+    {
+        "name": "Online Retail Dataset",
+        "description": "Online transactions for a UK online retailer."
+    },
+    {
+        "name": "Freebase Simple Topic Dump",
+        "description": "Freebase is an online effort to structure all human knowledge."
+    },
+    {
+        "name": "Farm Ads Dataset",
+        "description": "The text of farm ads from websites. Binary approval or disapproval by content owners is given."
+    },
+    {
+        "name": "The Pile",
+        "description": "Assembling several large datasets of diverse and unstructured texts"
+    },
+    {
+        "name": "OSCAR",
+        "description": "Large collection of monolingual corpora extracted from web data (Common Crawl dumps) covering 150+ languages"
+    },
+    {
+        "name": "OpenWebText",
+        "description": "An open-source recreation of the WebText corpus. The text is web content extracted from URLs shared on Reddit with at least three upvotes."
+    },
+    {
+        "name": "ROOTS",
+        "description": "A well-documented and representative multilingual dataset with the explicit goal of doing good for and by the people whose data was collected."
+    },
+    {
+        "name": "Poker Hand Dataset",
+        "description": "5 card hands from a standard 52 card deck."
+    },
+    {
+        "name": "Connect-4 Dataset",
+        "description": "Contains all legal 8-ply positions in the game of connect-4 in which neither player has won yet, and in which the next move is not forced."
+    },
+    {
+        "name": "Chess (King-Rook vs. King) Dataset",
+        "description": "Endgame Database for White King and Rook against Black King."
+    },
+    {
+        "name": "Chess (King-Rook vs. King-Pawn) Dataset",
+        "description": "King+Rook versus King+Pawn on a7."
+    },
+    {
+        "name": "Tic-Tac-Toe Endgame Dataset",
+        "description": "Binary classification for win conditions in tic-tac-toe."
+    },
+    {
+        "name": "Housing Data Set",
+        "description": "Median home values of Boston with associated home and neighborhood attributes."
+    },
+    {
+        "name": "The Getty Vocabularies",
+        "description": "structured terminology for art and other material culture, archival materials, visual surrogates, and bibliographic materials."
+    },
+    {
+        "name": "Yahoo! Front Page Today Module User Click Log",
+        "description": "User click log for news articles displayed in the Featured Tab of the Today Module on Yahoo! Front Page."
+    },
+    {
+        "name": "British Oceanographic Data Centre",
+        "description": "Biological, chemical, physical and geophysical data for oceans. 22K variables tracked."
+    },
+    {
+        "name": "Congressional Voting Records Dataset",
+        "description": "Voting data for all USA representatives on 16 issues."
+    },
+    {
+        "name": "Entree Chicago Recommendation Dataset",
+        "description": "Record of user interactions with Entree Chicago recommendation system."
+    },
+    {
+        "name": "Insurance Company Benchmark (COIL 2000)",
+        "description": "Information on customers of an insurance company."
+    },
+    {
+        "name": "Nursery Dataset",
+        "description": "Data from applicants to nursery schools."
+    },
+    {
+        "name": "University Dataset",
+        "description": "Data describing attributed of a large number of universities."
+    },
+    {
+        "name": "Blood Transfusion Service Center Dataset",
+        "description": "Data from blood transfusion service center. Gives data on donors return rate, frequency, etc."
+    },
+    {
+        "name": "Record Linkage Comparison Patterns Dataset",
+        "description": "Large dataset of records. Task is to link relevant records together."
+    },
+    {
+        "name": "Nomao Dataset",
+        "description": "Nomao collects data about places from many different sources. Task is to detect items that describe the same place."
+    },
+    {
+        "name": "Movie Dataset",
+        "description": "Data for 10,000 movies."
+    },
+    {
+        "name": "Open University Learning Analytics Dataset",
+        "description": "Information about students and their interactions with a virtual learning environment."
+    },
+    {
+        "name": "Mobile phone records",
+        "description": "Telecommunications activity and interactions"
+    }
+]

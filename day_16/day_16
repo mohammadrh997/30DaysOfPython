@@ -1,0 +1,45 @@
+# Day 16: 30 Days of python programming
+
+from datetime import datetime, date, timedelta
+
+# 1. Get current day, month, year, hour, minute and timestamp
+now = datetime.now()
+day = now.day
+month = now.month
+year = now.year
+hour = now.hour
+minute = now.minute
+timestamp = now.timestamp()
+print(day, month, year, hour, minute)
+print('timestamp:', timestamp)
+
+
+# 2. Format the current date using "%m/%d/%Y, %H:%M:%S"
+formatted = now.strftime("%m/%d/%Y, %H:%M:%S")
+print(formatted)
+
+
+# 3. Today is 5 December, 2019. Change this time string to time.
+date_string = "5 December, 2019"
+date_object = datetime.strptime(date_string, "%d %B, %Y")
+print(date_object)  # 2019-12-05 00:00:00
+
+
+# 4. Calculate the time difference between now and new year
+new_year = datetime(year + 1, 1, 1)
+time_left = new_year - now
+print('Time left for new year:', time_left)
+
+
+# 5. Calculate the time difference between 1 January 1970 and now
+unix_epoch = datetime(1970, 1, 1)
+diff_from_epoch = now - unix_epoch
+print('Time since 1 Jan 1970:', diff_from_epoch)
+
+
+# 6. What can you use datetime for?
+# - Time series analysis: tracking data points over time
+# - Logging timestamps of user actions in an application
+# - Scheduling posts on a blog or social media platform
+# - Calculating ages, deadlines, or countdowns
+# - Measuring how long a function or process takes to run

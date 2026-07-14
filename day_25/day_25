@@ -1,0 +1,50 @@
+# =============================================================
+# Day 25: Pandas - Solutions
+# =============================================================
+
+import pandas as pd
+
+# Read the hacker_news.csv file
+df = pd.read_csv('day_25/hacker_news.csv')
+
+# 1. First five rows
+print('--- First 5 rows ---')
+print(df.head())
+
+# 2. Last five rows
+print('\n--- Last 5 rows ---')
+print(df.tail())
+
+# 3. Title column as pandas series
+print('\n--- Title column ---')
+titles = df['title']
+print(titles)
+
+# 4. Number of rows and columns
+print('\n--- Shape ---')
+print(f'Rows: {df.shape[0]}, Columns: {df.shape[1]}')
+
+# 5. Filter titles containing python
+print('\n--- Titles containing python ---')
+python_df = df[df['title'].str.contains('python', case=False, na=False)]
+print(python_df['title'])
+print(f'Count: {len(python_df)}')
+
+# 6. Filter titles containing JavaScript
+print('\n--- Titles containing JavaScript ---')
+js_df = df[df['title'].str.contains('javascript', case=False, na=False)]
+print(js_df['title'])
+print(f'Count: {len(js_df)}')
+
+# 7. Explore the data
+print('\n--- Data Info ---')
+print(df.info())
+
+print('\n--- Column Names ---')
+print(df.columns.tolist())
+
+print('\n--- Basic Statistics ---')
+print(df.describe())
+
+print('\n--- Missing Values ---')
+print(df.isna().sum())
